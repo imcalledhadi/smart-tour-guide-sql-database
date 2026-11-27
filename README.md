@@ -1,4 +1,4 @@
-# Smart Tour Guide Database — MySQL Relational System 🏔️
+# Smart Tour Guide Database - MySQL Relational System 🏔️
 
 A normalized **10-table MySQL relational database** designed to organize tourism data across **13 scenic & northern destinations of Pakistan**, developed for the Database Systems course at **COMSATS University Islamabad**.
 
@@ -46,13 +46,13 @@ Murree · Naran · Skardu · Hunza · Swat · Kumrat · Fairy Meadows · Chitral
 
 ## 📂 Repository Contents
 
-- `smarttourguide.sql` — Full MySQL dump (DDL + seed data for all 10 tables)
-- `ER Diagram.png` — Entity-Relationship diagram
-- `Project Report.pdf` — Full design documentation, multiplicity tables, and critical analysis
-- `Tables.pdf` & `Database.xlsx` — Tabular schema and dataset reference
+- `smarttourguide.sql` - Full MySQL dump (DDL + seed data for all 10 tables)
+- `ER Diagram.png` - Entity-Relationship diagram
+- `Project Report.pdf` - Full design documentation, multiplicity tables, and critical analysis
+- `Tables.pdf` & `Database.xlsx` - Tabular schema and dataset reference
 
 ## 👥 Authors
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
 - **Muhammad Affan** (`FA23-BCE-057`)
 - **Muhammad Faizan Tariq** (`FA23-BCE-123`)
