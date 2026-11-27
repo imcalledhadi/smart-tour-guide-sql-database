@@ -53,6 +53,6 @@ Murree · Naran · Skardu · Hunza · Swat · Kumrat · Fairy Meadows · Chitral
 
 ## 👥 Authors
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [Portfolio](https://abdulhadi-portfolio.web.app/) · [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
-- **Muhammad Affan** (`FA23-BCE-057`)
-- **Muhammad Faizan Tariq** (`FA23-BCE-123`)
+- **Muhammad Abdul Hadi** - [Portfolio](https://abdulhadi-portfolio.web.app/) · [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Affan**
+- **Muhammad Faizan Tariq**
