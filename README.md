@@ -28,7 +28,7 @@ Murree · Naran · Skardu · Hunza · Swat · Kumrat · Fairy Meadows · Chitral
 
 ## 🚀 Usage
 
-1. Create and import the database in MySQL 8.0+:
+1. Create and import the database in **MySQL `8.0.43`** (or compatible MySQL 8.0+):
    ```sql
    CREATE DATABASE smarttourguide;
    USE smarttourguide;
